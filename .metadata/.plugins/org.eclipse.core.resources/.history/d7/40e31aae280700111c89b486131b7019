@@ -1,0 +1,9 @@
+package com.klu.service;
+@Service
+
+public class MessageService {
+	public String getMessage() {
+		return "Welcome to Spring boot MVC Application!";
+	}
+	
+}

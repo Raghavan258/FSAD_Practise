@@ -1,0 +1,29 @@
+package com.klu.model;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Component;
+
+@Component
+public class CourseRegistration {
+	@Value("101")
+	private int rollNo;
+	@Value("Raghavan")
+	private String studentName;
+	@Value("FSAD")
+	private String courseName;
+	@Value("4")
+	private int semester;
+	
+	public CourseRegistration(int rollNo, String studentName, String courseName, int semester) {
+		this.rollNo=rollNo;
+		this.studentName=studentName;
+		this.courseName=courseName;
+		this.semester=semester;
+	}
+	public void display() {
+		System.out.println("RollNo: "+rollNo);
+		System.out.println("Student Name: "+studentName);
+		System.out.println("Course Name: "+courseName);
+		System.out.println("Semester: "+semester);
+	}
+}

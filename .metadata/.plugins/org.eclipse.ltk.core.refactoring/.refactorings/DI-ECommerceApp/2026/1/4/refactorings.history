@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Convert local variable &apos;com.klu.main.MainApp.main(...).cn&apos; in &apos;com.klu.main.MainApp.main(...)&apos; to field&#x0D;&#x0A;- Original project: &apos;DI-ECommerceApp&apos;&#x0D;&#x0A;- Original element: &apos;com.klu.main.MainApp.main(...).cn&apos;&#x0D;&#x0A;- Field name: &apos;cn&apos;&#x0D;&#x0A;- Initialize field in method&#x0D;&#x0A;- Declared visibility: &apos;private&apos;&#x0D;&#x0A;- Declare field &apos;static&apos;" description="Convert local variable &apos;cn&apos; to field" final="false" flags="2" id="org.eclipse.jdt.ui.promote.temp" initialize="1" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.klu.main{MainApp.java" name="cn" selection="319 60" stamp="1768987704585" static="true" version="1.0" visibility="2"/>
+</session>
